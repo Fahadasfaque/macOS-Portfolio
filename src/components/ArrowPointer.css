@@ -1,0 +1,27 @@
+.curzr {
+  --size: 20px;
+  --delay: 100ms;
+  --body-color: #f2f5f8;
+  --outline-color: #111920;
+
+  box-sizing: border-box;
+  position: fixed;
+  top: 0;
+  left: calc(var(--size) / -2);
+  z-index: 2147483647;
+  width: var(--size);
+  height: var(--size);
+  transition:
+    500ms,
+    transform var(--delay);
+  user-select: none;
+  pointer-events: none;
+}
+
+.curzr .inner {
+  fill: var(--body-color);
+}
+
+.curzr .outer {
+  fill: var(--outline-color);
+}
