@@ -1,6 +1,6 @@
 # 🍎 macOS Portfolio Experience
 
-![Portfolio Banner](public/banner-placeholder.png)
+![Portfolio Banner](https://res.cloudinary.com/dhclr2ufn/image/upload/v1770110396/Screenshot_2026-02-03_134931_awbsc0.png)
 
 > _An immersive, interactive portfolio website crafted to replicate the macOS desktop experience on the web._
 
